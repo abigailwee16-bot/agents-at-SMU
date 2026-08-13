@@ -1,0 +1,6 @@
+{
+  "name": "Precision Markets",
+  "description": "Modern dark-mode financial markets terminal featuring stock indices, crypto, forex, interactive charts, market screener, and real-time market data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-surface: #0f131e;
+    --bg-surface-lowest: #0a0e18;
+    --bg-surface-low: #171b26;
+    --bg-surface-container: #1d212d;
+    --bg-surface-high: #262a37;
+    --bg-surface-highest: #2f3341;
+    --bg-surface-bright: #353945;
+    
+    --color-primary: #2962ff;
+    --color-market-up: #089981;
+    --color-market-down: #f23645;
+    --color-border: #262a37;
+  }
+
+  body {
+    background-color: #0f131e;
+    color: #dfe2f1;
+    font-family: 'Hanken Grotesk', sans-serif;
+  }
+
+  .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Custom scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0e18;
+}
+::-webkit-scrollbar-thumb {
+  background: #262a37;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #353945;
+}
+
+/* Animations for live price ticks */
+@keyframes priceUpPulse {
+  0% { background-color: rgba(8, 153, 129, 0.35); }
+  100% { background-color: transparent; }
+}
+
+@keyframes priceDownPulse {
+  0% { background-color: rgba(242, 54, 69, 0.35); }
+  100% { background-color: transparent; }
+}
+
+.flash-up {
+  animation: priceUpPulse 1.2s ease-out;
+}
+
+.flash-down {
+  animation: priceDownPulse 1.2s ease-out;
+}
+
